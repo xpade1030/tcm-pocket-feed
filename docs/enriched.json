@@ -4588,5 +4588,23 @@
   "deadline": null,
   "effective": null,
   "course": null
+ },
+ "4217:dad8bc8eb800": {
+  "topics": [
+   "apply"
+  ],
+  "hidden": false,
+  "title": "三高加強照護方案期末報告範本開放下載",
+  "points": [
+   "提供期末報告 Word 範本，供參與院所下載參考。",
+   "報告無固定格式，可依實際執行情形調整範本欄位與內容。",
+   "可說明收案與照護方式、執行成果、代表案例，以及遇到的問題與改善建議。",
+   "報告中須註明執行機構、執行醫師及執行期間。"
+  ],
+  "audience": "參與三高加強照護方案的院所",
+  "action": "如需撰寫期末報告，可下載範本參考，並於報告中註明執行機構、執行醫師及執行期間。",
+  "deadline": null,
+  "effective": null,
+  "course": null
  }
 }

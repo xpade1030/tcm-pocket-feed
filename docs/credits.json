@@ -467,5 +467,40 @@
    }
   ],
   "note": null
+ },
+ "4219:185f7e9a7c11": {
+  "items": [
+   {
+    "system": "pgy",
+    "type": "行政",
+    "amount": 1,
+    "unit": "學時"
+   },
+   {
+    "system": "pgy",
+    "type": "衛生",
+    "amount": 3,
+    "unit": "學時"
+   },
+   {
+    "system": "pgy",
+    "type": "衛生",
+    "amount": 3,
+    "unit": "學時"
+   },
+   {
+    "system": "program",
+    "type": "特定門診專案計畫",
+    "amount": null,
+    "unit": "學時"
+   },
+   {
+    "system": "program",
+    "type": "西醫住院暨醫院專案計畫",
+    "amount": null,
+    "unit": "學時"
+   }
+  ],
+  "note": "上午場（特定門診專案計畫）PGY 為行政1、衛生3學時，下午場（西醫住院暨醫院專案計畫）為衛生3學時；無繼續教育積分，專案修習資格未載明時數。"
  }
 }

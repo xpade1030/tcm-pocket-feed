@@ -4606,5 +4606,65 @@
   "deadline": null,
   "effective": null,
   "course": null
+ },
+ "4219:18dbe83dd06a": {
+  "topics": [
+   "course",
+   "apply"
+  ],
+  "hidden": false,
+  "title": "中區1/24專案影音課程開課，1/15前報名",
+  "points": [
+   "2027年1月24日上午、下午各一場實體影音課程，地點在臺中市中醫師公會。",
+   "每場限50名，已具資格者免再報名，報名至1月15日止，額滿即止，不受理現場報名。",
+   "每場費用800元，不計繼續教育積分，僅供修習資格及PGY學時。"
+  ],
+  "audience": null,
+  "action": "於2027年1月15日前至報名表單報名，額滿即止，不受理現場報名及繳費。",
+  "deadline": "2027-01-15",
+  "effective": null,
+  "course": {
+   "name": "中區分會專案影音課程",
+   "organizer": "中醫門診醫療服務審查執行會中區分會",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "上午09:00–12:30（08:30報到）；下午13:00–16:30（12:30報到）",
+   "location": "臺中市中醫師公會（臺中市北區崇德路一段156號11樓之5）",
+   "online": false,
+   "mode": "實體",
+   "restriction": null,
+   "credits": "無繼續教育積分，僅供修習資格及PGY學時（上午場：醫務行政*1、衛生政策*3；下午場：衛生政策*3）",
+   "fee": "800元/場",
+   "registerUrl": "https://forms.gle/yf3EhFZzu5LaYwkX8",
+   "registerDeadline": "2027-01-15",
+   "regions": [
+    "中區"
+   ],
+   "project": "特定疾病門診加強照護、西醫住院輔助",
+   "sessions": [
+    {
+     "region": "中區",
+     "date": "2027-01-24",
+     "time": "09:00–12:30（08:30報到）",
+     "location": "臺中市中醫師公會（臺中市北區崇德路一段156號11樓之5）",
+     "fee": "800元",
+     "registerDeadline": "2027-01-15",
+     "registerUrl": "https://forms.gle/yf3EhFZzu5LaYwkX8",
+     "contact": null,
+     "note": "特定門診專案計畫，學時為醫務行政*1、衛生政策*3"
+    },
+    {
+     "region": "中區",
+     "date": "2027-01-24",
+     "time": "13:00–16:30（12:30報到）",
+     "location": "臺中市中醫師公會（臺中市北區崇德路一段156號11樓之5）",
+     "fee": "800元",
+     "registerDeadline": "2027-01-15",
+     "registerUrl": "https://forms.gle/yf3EhFZzu5LaYwkX8",
+     "contact": null,
+     "note": "西醫住院暨醫院專案計畫，學時為衛生政策*3"
+    }
+   ]
+  }
  }
 }
